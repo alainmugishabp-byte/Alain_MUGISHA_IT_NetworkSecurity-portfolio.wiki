@@ -8,12 +8,7 @@
 
 ## Welcome to My IT & Cybersecurity Portfolio
 
-Welcome to my professional portfolio documenting my experience, projects, technical skills, and practical implementations across:
-
-**Network Security**  
-**Network Engineering**  
-**System Administration**  
-**SOC & Cybersecurity**
+Welcome to my professional portfolio documenting my experience, projects, technical skills, and practical implementations across: **Network Security** , **Network Engineering** , **System Administration** , **SOC & Cybersecurity**
 
 ---
 

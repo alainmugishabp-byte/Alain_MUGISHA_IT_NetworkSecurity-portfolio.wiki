@@ -1,4 +1,4 @@
-# 👨‍💻 Alain Mugisha
+# **Alain Mugisha**
 
 ### IT Support Specialist | Network & Security Engineer | Cybersecurity Professional
 
@@ -100,9 +100,9 @@ No passwords, API keys, customer information, private keys, or confidential prod
 **Alain Mugisha**  
 Kigali, Rwanda
 
-🔗 LinkedIn: [My LinkedIn Profile](YOUR-LINKEDIN-LINK)
+🔗 LinkedIn: linkedin.com/in/alain-mugisha-362798129
 
-Email: YOUR-EMAIL
+Email: mugisha.alainbp@gmail.com
 
 ---
 

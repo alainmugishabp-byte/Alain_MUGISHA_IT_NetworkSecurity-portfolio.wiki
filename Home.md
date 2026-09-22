@@ -1,88 +1,107 @@
-# **Alain Mugisha**
-
-### IT Support Specialist | Network & Security Engineer | Cybersecurity Professional
+### IT Support Specialist | Network & Security Engineer | NOC & Cybersecurity Professional
 
 ---
 
 ![Network Security](https://images.unsplash.com/photo-1558494949-ef010cbdcc31)
 
-## Welcome to My IT & Cybersecurity Portfolio
+## 🚀 Welcome to My IT & Cybersecurity Portfolio
 
-Welcome to my professional portfolio documenting my experience, projects, technical skills, and practical implementations across: **Network Security** , **Network Engineering** , **System Administration** , **SOC & Cybersecurity**
+Welcome to my professional portfolio documenting my experience, projects, technical skills, and practical implementations across:
+
+🔐 **Network Security**
+🌐 **Network Engineering**
+📡 **Network Operations Center (NOC)**
+🖥️ **System Administration**
+🛡️ **SOC & Cybersecurity**
 
 ---
 
-## Portfolio Areas
+## 🧭 Portfolio Areas
 
-### Network Security
+### 🔐 Network Security
 
 **Technologies:** FortiGate • FortiSwitch • FortiManager • FortiAnalyzer • Check Point • VPN • SD-LAN
 
-[View Network Security Projects →](Network-Security)
+[[View Network Security Projects →](https://chatgpt.com/c/Network-Security)](Network-Security)
 
 ---
 
-### Network Engineering
+### 🌐 Network Engineering
 
 **Skills:** Routing • Switching • VLANs • LAN/WAN • DNS • DHCP • Wireless • Troubleshooting
 
-[View Network Engineering Projects →](Network-Engineering)
+[[View Network Engineering Projects →](https://chatgpt.com/c/Network-Engineering)](Network-Engineering)
 
 ---
 
-### System Administration
+### 📡 Network Operations Center (NOC)
+
+**Skills:** Network Monitoring • Incident Detection • Troubleshooting • Network Availability • Performance Monitoring • Escalation • SLA Management • Fault Management
+
+**Technologies:** FortiAnalyzer • Network Monitoring Tools • SNMP • Syslog • DNS • DHCP • VPN • LAN/WAN
+
+[[View NOC Operations →](https://chatgpt.com/c/NOC-Operations)](NOC-Operations)
+
+---
+
+### 🖥️ System Administration
 
 **Skills:** Windows • Endpoint Support • User Management • Access Management • Troubleshooting • Deployment
 
-[View System Administration →](System-Administration)
+[[View System Administration →](https://chatgpt.com/c/System-Administration)](System-Administration)
 
 ---
 
-### SOC & Cybersecurity
+### 🛡️ SOC & Cybersecurity
 
 **Skills:** Security Monitoring • CTI • IOC Analysis • Incident Response • SIEM • Security Automation
 
-[View SOC & Cybersecurity →](SOC-Analyst)
+[[View SOC & Cybersecurity →](https://chatgpt.com/c/SOC-Analyst)](SOC-Analyst)
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-| Project | Area | Technologies |
-|---|---|---|
-| 1. SD-LAN Deployment | Network Security | FortiGate, FortiSwitch |
-| 2. CTI Integration | Cybersecurity | MISP, FortiGate |
-| 3. Security Monitoring | SOC | FortiAnalyzer |
-| 4. Security Automation | Cybersecurity | CTI, ML, SOAR |
-| 5. Enterprise Networking | Networking | Routing, Switching, VLAN |
+| Project                                | Area             | Technologies             |
+| -------------------------------------- | ---------------- | ------------------------ |
+| 🔐 SD-LAN Deployment                   | Network Security | FortiGate, FortiSwitch   |
+| 🧠 CTI Integration                     | Cybersecurity    | MISP, FortiGate          |
+| 🛡️ Security Monitoring                | SOC              | FortiAnalyzer            |
+| 📡 Network Monitoring & NOC Operations | NOC              | Monitoring, SNMP, Syslog |
+| 🤖 Security Automation                 | Cybersecurity    | CTI, ML, SOAR            |
+| 🌐 Enterprise Networking               | Networking       | Routing, Switching, VLAN |
 
 ---
 
-## Core Technologies
+## 🛠️ Core Technologies
 
-`FortiGate` `FortiSwitch` `FortiAnalyzer` `FortiManager`  
-`Check Point` `Cisco` `MISP` `Windows` `Linux`  
+`FortiGate` `FortiSwitch` `FortiAnalyzer` `FortiManager`
+`Check Point` `Cisco` `MISP` `Windows` `Linux`
 `VPN` `VLAN` `SD-LAN` `LAN/WAN` `SIEM` `CTI`
+`SNMP` `Syslog` `Network Monitoring` `NOC`
 
 ---
 
-## Professional Focus
+## 📊 Professional Focus
 
-**Network Security**  
+**Network Security**
 ████████████████████
 
-**Network Engineering**  
+**Network Engineering**
 ██████████████████
 
-**Cybersecurity / SOC**  
+**NOC / Network Operations**
+██████████████████
+
+**Cybersecurity / SOC**
 ████████████████
 
-**System Administration**  
+**System Administration**
 ███████████████
 
 ---
 
-## Security Notice
+## 🔒 Security Notice
 
 All projects and screenshots in this portfolio are sanitized.
 
@@ -90,15 +109,15 @@ No passwords, API keys, customer information, private keys, or confidential prod
 
 ---
 
-## Contact
+## 📫 Contact
 
-**Alain Mugisha**  
-Kigali, Rwanda
+**Alain Mugisha**
+📍 Kigali, Rwanda
 
-🔗 LinkedIn: linkedin.com/in/alain-mugisha-362798129
+🔗 LinkedIn: [[My LinkedIn Profile](https://chatgpt.com/c/YOUR-LINKEDIN-LINK)](YOUR-LINKEDIN-LINK)
 
-Email: mugisha.alainbp@gmail.com
+📧 Email: YOUR-EMAIL
 
 ---
 
-> Building secure networks. Supporting reliable systems. Strengthening cybersecurity.
+> Building secure networks. Monitoring reliable infrastructure. Supporting systems. Strengthening cybersecurity.

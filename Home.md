@@ -6,20 +6,20 @@
 
 ![Network Security](https://images.unsplash.com/photo-1558494949-ef010cbdcc31)
 
-## 🚀 Welcome to My IT & Cybersecurity Portfolio
+## Welcome to My IT & Cybersecurity Portfolio
 
 Welcome to my professional portfolio documenting my experience, projects, technical skills, and practical implementations across:
 
-🔐 **Network Security**  
-🌐 **Network Engineering**  
-🖥️ **System Administration**  
-🛡️ **SOC & Cybersecurity**
+**Network Security**  
+**Network Engineering**  
+**System Administration**  
+**SOC & Cybersecurity**
 
 ---
 
-## 🧭 Portfolio Areas
+## Portfolio Areas
 
-### 🔐 Network Security
+### Network Security
 
 **Technologies:** FortiGate • FortiSwitch • FortiManager • FortiAnalyzer • Check Point • VPN • SD-LAN
 
@@ -27,7 +27,7 @@ Welcome to my professional portfolio documenting my experience, projects, techni
 
 ---
 
-### 🌐 Network Engineering
+### Network Engineering
 
 **Skills:** Routing • Switching • VLANs • LAN/WAN • DNS • DHCP • Wireless • Troubleshooting
 
@@ -35,7 +35,7 @@ Welcome to my professional portfolio documenting my experience, projects, techni
 
 ---
 
-### 🖥️ System Administration
+### System Administration
 
 **Skills:** Windows • Endpoint Support • User Management • Access Management • Troubleshooting • Deployment
 
@@ -43,7 +43,7 @@ Welcome to my professional portfolio documenting my experience, projects, techni
 
 ---
 
-### 🛡️ SOC & Cybersecurity
+### SOC & Cybersecurity
 
 **Skills:** Security Monitoring • CTI • IOC Analysis • Incident Response • SIEM • Security Automation
 
@@ -51,19 +51,19 @@ Welcome to my professional portfolio documenting my experience, projects, techni
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Area | Technologies |
 |---|---|---|
-| 🔐 SD-LAN Deployment | Network Security | FortiGate, FortiSwitch |
-| 🧠 CTI Integration | Cybersecurity | MISP, FortiGate |
-| 🛡️ Security Monitoring | SOC | FortiAnalyzer |
-| 🤖 Security Automation | Cybersecurity | CTI, ML, SOAR |
-| 🌐 Enterprise Networking | Networking | Routing, Switching, VLAN |
+| 1. SD-LAN Deployment | Network Security | FortiGate, FortiSwitch |
+| 2. CTI Integration | Cybersecurity | MISP, FortiGate |
+| 3. Security Monitoring | SOC | FortiAnalyzer |
+| 4. Security Automation | Cybersecurity | CTI, ML, SOAR |
+| 5. Enterprise Networking | Networking | Routing, Switching, VLAN |
 
 ---
 
-## 🛠️ Core Technologies
+## Core Technologies
 
 `FortiGate` `FortiSwitch` `FortiAnalyzer` `FortiManager`  
 `Check Point` `Cisco` `MISP` `Windows` `Linux`  
@@ -71,7 +71,7 @@ Welcome to my professional portfolio documenting my experience, projects, techni
 
 ---
 
-## 📊 Professional Focus
+## Professional Focus
 
 **Network Security**  
 ████████████████████
@@ -87,7 +87,7 @@ Welcome to my professional portfolio documenting my experience, projects, techni
 
 ---
 
-## 🔒 Security Notice
+## Security Notice
 
 All projects and screenshots in this portfolio are sanitized.
 
@@ -95,14 +95,14 @@ No passwords, API keys, customer information, private keys, or confidential prod
 
 ---
 
-## 📫 Contact
+## Contact
 
 **Alain Mugisha**  
-📍 Kigali, Rwanda
+Kigali, Rwanda
 
 🔗 LinkedIn: [My LinkedIn Profile](YOUR-LINKEDIN-LINK)
 
-📧 Email: YOUR-EMAIL
+Email: YOUR-EMAIL
 
 ---
 
